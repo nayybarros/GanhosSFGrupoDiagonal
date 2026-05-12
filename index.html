@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apresentação Executiva — Salesforce</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:Arial,sans-serif;
+background:#002E24;
+color:white;
+line-height:1.6;
+}
+
+section{
+padding:80px 40px;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+background:linear-gradient(135deg,#002E24 30%, #007A5E 100%);
+}
+
+.tag{
+color:#16D6B0;
+letter-spacing:4px;
+font-size:14px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:72px;
+line-height:1;
+}
+
+.subtitle{
+margin-top:30px;
+font-size:24px;
+max-width:850px;
+color:#d1fae5;
+}
+
+.cards{
+display:flex;
+gap:24px;
+margin-top:60px;
+flex-wrap:wrap;
+}
+
+.card{
+background:rgba(255,255,255,0.06);
+border:1px solid rgba(255,255,255,0.08);
+border-radius:24px;
+padding:30px;
+flex:1;
+min-width:260px;
+}
+
+.big{
+font-size:48px;
+font-weight:bold;
+color:#16D6B0;
+}
+
+.light{
+background:#f5f7fa;
+color:#111827;
+}
+
+.green{
+background:#007A5E;
+}
+
+.dark{
+background:#002E24;
+}
+
+.mint{
+background:#16D6B0;
+color:#002E24;
+}
+
+.blue{
+background:#2EA7D1;
+}
+
+.section-title{
+font-size:52px;
+margin-bottom:18px;
+}
+
+.section-subtitle{
+font-size:22px;
+margin-bottom:40px;
+color:#d1d5db;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.box{
+background:white;
+padding:40px;
+border-radius:24px;
+}
+
+.box h3{
+font-size:28px;
+margin-bottom:20px;
+}
+
+.box ul li{
+margin-bottom:14px;
+font-size:18px;
+}
+
+.blue-border{
+border-left:8px solid #2EA7D1;
+}
+
+.green-border{
+border-left:8px solid #16D6B0;
+}
+
+.table-wrap{
+overflow:auto;
+border-radius:24px;
+margin-top:40px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+padding:22px;
+text-align:left;
+background:rgba(255,255,255,0.08);
+font-size:20px;
+}
+
+td{
+padding:18px;
+border-top:1px solid rgba(255,255,255,0.08);
+font-size:17px;
+vertical-align:top;
+}
+
+.gains-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:24px;
+margin-top:40px;
+}
+
+.gain{
+background:rgba(255,255,255,0.5);
+padding:28px;
+border-radius:20px;
+font-size:22px;
+font-weight:bold;
+}
+
+.highlight{
+background:#002E24;
+padding:40px;
+border-radius:24px;
+margin-top:50px;
+}
+
+.highlight h3{
+font-size:32px;
+margin-bottom:20px;
+color:#16D6B0;
+}
+
+.highlight p{
+font-size:22px;
+line-height:1.8;
+color:#d1fae5;
+}
+
+.footer{
+text-align:center;
+}
+
+.footer h2{
+font-size:64px;
+}
+
+.footer p{
+font-size:26px;
+margin-top:20px;
+}
+
+@media(max-width:900px){
+
+h1{
+font-size:44px;
+}
+
+.grid,
+.gains-grid{
+grid-template-columns:1fr;
+}
+
+section{
+padding:50px 20px;
+}
+
+.footer h2{
+font-size:40px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="container">
+
+<div class="tag">GRUPO DIAGONAL</div>
+
+<h1>Migração do CRM CV<br>para Salesforce</h1>
+
+<p class="subtitle">
+Evolução operacional, automação de processos e centralização estratégica da operação comercial.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>Novo Go-Live</h3>
+<div class="big">04/06</div>
+</div>
+
+<div class="card">
+<h3>Objetivo</h3>
+<p>Escalar a operação comercial com maior governança, automação e inteligência operacional.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="light">
+<div class="container">
+
+<h2 class="section-title">Transformação Operacional</h2>
+
+<p class="section-subtitle" style="color:#4B5563;">
+De um modelo operacional manual e descentralizado para uma operação integrada, automatizada e escalável.
+</p>
+
+<div class="grid">
+
+<div class="box blue-border">
+<h3>CV — Cenário Atual</h3>
+<ul>
+<li>Processos descentralizados</li>
+<li>Dependência de Excel, e-mail e WhatsApp</li>
+<li>Fluxos manuais</li>
+<li>Baixa rastreabilidade</li>
+<li>Maior vulnerabilidade operacional</li>
+<li>Comunicação pulverizada</li>
+</ul>
+</div>
+
+<div class="box green-border">
+<h3>Salesforce — Novo Modelo</h3>
+<ul>
+<li>Fluxos integrados</li>
+<li>Automação operacional</li>
+<li>Governança e auditoria</li>
+<li>Centralização operacional</li>
+<li>Segurança e rastreabilidade</li>
+<li>Escalabilidade operacional</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="green">
+<div class="container">
+
+<h2 class="section-title">LEADS — Evolução Operacional</h2>
+
+<div class="table-wrap">
+<table>
+
+<thead>
+<tr>
+<th>CV</th>
+<th>Salesforce</th>
+<th>Ganho Esperado</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Lead roletado sem prioridade</td>
+<td>Lead com roleta inteligente e priorização</td>
+<td>Maior velocidade e melhor distribuição</td>
+</tr>
+
+<tr>
+<td>Lead parado na base do corretor</td>
+<td>Redistribuição automática via OmniChannel</td>
+<td>Redução de perda de lead e maior conversão</td>
+</tr>
+
+<tr>
+<td>Lead recebido sem notificação eficiente</td>
+<td>Aceite obrigatório e identificação da fila de origem</td>
+<td>Rastreabilidade e governança do atendimento</td>
+</tr>
+
+<tr>
+<td>SDR usando CV + Bootemaker</td>
+<td>Qualificação integrada via Talk da Morada</td>
+<td>Centralização operacional e produtividade</td>
+</tr>
+
+<tr>
+<td>Visita sem obrigatoriedade de dados</td>
+<td>Obrigatoriedade de empreendimento e PDV</td>
+<td>Maior qualidade e confiabilidade dos dados</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<section class="dark">
+<div class="container">
+
+<h2 class="section-title">OPORTUNIDADES — Automação e Governança</h2>
+
+<div class="table-wrap">
+<table>
+
+<thead>
+<tr>
+<th>CV</th>
+<th>Salesforce</th>
+<th>Ganho Esperado</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Aprovador no Excel</td>
+<td>Simulador com contação aprovada dentro do sistema</td>
+<td>Maior controle e redução de erros manuais</td>
+</tr>
+
+<tr>
+<td>Aprovado via Excel</td>
+<td>Simulador livre integrado ao espelho de vendas</td>
+<td>Agilidade operacional</td>
+</tr>
+
+<tr>
+<td>Alçada via WhatsApp</td>
+<td>Alçada automática e por nível</td>
+<td>Governança e rastreabilidade</td>
+</tr>
+
+<tr>
+<td>Fluxo vulnerável após aprovação</td>
+<td>Trava automática após contação aprovada</td>
+<td>Segurança operacional</td>
+</tr>
+
+<tr>
+<td>Anexar comprovante manual</td>
+<td>Identificação automática de pagamento</td>
+<td>Redução de retrabalho</td>
+</tr>
+
+<tr>
+<td>Venda contabilizada manualmente</td>
+<td>Venda ganha automática mediante critérios</td>
+<td>Automação ponta a ponta</td>
+</tr>
+
+<tr>
+<td>Reembolso via e-mail</td>
+<td>Tarefa automática para financeiro</td>
+<td>Agilidade e controle financeiro</td>
+</tr>
+
+<tr>
+<td>Distribuição manual de comissão</td>
+<td>Distribuição automática por equipe</td>
+<td>Redução operacional</td>
+</tr>
+
+<tr>
+<td>Comunicação via e-mail e WhatsApp</td>
+<td>Chatter e fluxos automatizados</td>
+<td>Centralização da comunicação</td>
+</tr>
+
+<tr>
+<td>Informações descentralizadas</td>
+<td>Relatórios estruturados de submotivos</td>
+<td>Inteligência e tomada de decisão</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<section class="green">
+<div class="container">
+
+<h2 class="section-title">REPASSE, REGISTRO E RETENÇÃO</h2>
+
+<div class="table-wrap">
+<table>
+
+<thead>
+<tr>
+<th>CV / Processo Atual</th>
+<th>Salesforce</th>
+<th>Ganho Esperado</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Criação manual de contrato de ITBI</td>
+<td>Automação do processo na venda ganha</td>
+<td>Redução operacional e padronização</td>
+</tr>
+
+<tr>
+<td>Renegociação consultando RM + CV + Excel</td>
+<td>Renegociação em tela única no Salesforce</td>
+<td>Redução de 30min para 5min</td>
+</tr>
+
+<tr>
+<td>Aditivos contabilizados manualmente via e-mail</td>
+<td>Aditivo contabilizado automaticamente após assinatura e aprovação</td>
+<td>Maior velocidade e menor dependência manual</td>
+</tr>
+
+<tr>
+<td>Lançamento manual de taxas ITBI via RM e CV</td>
+<td>Processo integrado via gatilho do repasse</td>
+<td>Redução de 30min para 10min</td>
+</tr>
+
+<tr>
+<td>Repasse iniciado apenas após venda</td>
+<td>Antecipação na assinatura do contrato</td>
+<td>Antecipação operacional de até 7 dias</td>
+</tr>
+
+<tr>
+<td>Fluxo único de repasse, registro e retenção</td>
+<td>Divisão por etapas e subetapas</td>
+<td>Maior controle operacional</td>
+</tr>
+
+<tr>
+<td>Muitas etapas manuais</td>
+<td>Redução de etapas por automação</td>
+<td>Maior produtividade operacional</td>
+</tr>
+
+<tr>
+<td>Informações vulneráveis</td>
+<td>Travas e checagens automáticas</td>
+<td>Segurança e compliance</td>
+</tr>
+
+<tr>
+<td>Retenção acompanhada por e-mail</td>
+<td>Kanban automatizado integrado ao comercial, repasse e comissão</td>
+<td>Centralização operacional</td>
+</tr>
+
+<tr>
+<td>Simulador em Excel</td>
+<td>Simulador integrado com regras e políticas</td>
+<td>Padronização e governança</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<section class="mint">
+<div class="container">
+
+<h2 class="section-title">Potencial de Ganho Operacional</h2>
+
+<p class="section-subtitle" style="color:#064E3B;">
+Entre Janeiro e Abril foram realizados R$ 250MM em vendas com 950 vendas em uma operação altamente manual.
+</p>
+
+<div class="gains-grid">
+
+<div class="gain">Redução estimada de 30% a 50% do retrabalho operacional</div>
+<div class="gain">Maior velocidade em aprovação, repasse e contabilização</div>
+<div class="gain">Centralização de comunicação e fluxos</div>
+<div class="gain">Escalabilidade operacional sem crescimento proporcional da equipe</div>
+<div class="gain">Maior capacidade de atendimento e conversão</div>
+<div class="gain">Redução de perdas operacionais e erros manuais</div>
+<div class="gain">Maior segurança e governança de dados</div>
+<div class="gain">Possível impacto positivo na conversão comercial</div>
+
+</div>
+
+<div class="highlight">
+
+<h3>Mensagem Executiva</h3>
+
+<p>
+Se com uma operação altamente manual o grupo realizou R$ 250MM em vendas e 950 vendas entre Janeiro e Abril, o Salesforce representa uma oportunidade direta de ganho de escala, produtividade e eficiência operacional, reduzindo retrabalho, acelerando fluxos críticos e preparando a operação para crescimento sustentável sem aumento proporcional da estrutura operacional.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<section class="dark">
+<div class="container">
+
+<h2 class="section-title">Go-Live — 04/06</h2>
+
+<div class="grid" style="margin-top:40px;">
+
+<div class="card">
+<h3 style="color:#16D6B0;">Go-Live Geral</h3>
+
+<ul>
+<li>Entrada completa da operação</li>
+<li>Consolidação imediata dos fluxos</li>
+<li>Maior impacto operacional inicial</li>
+<li>Maior volume simultâneo de suporte</li>
+</ul>
+</div>
+
+<div class="card">
+<h3 style="color:#16D6B0;">Go-Live Parcial</h3>
+
+<ul>
+<li>Entrada gradual por frentes</li>
+<li>Mitigação de riscos operacionais</li>
+<li>Maior estabilidade operacional</li>
+<li>Acompanhamento controlado da adoção</li>
+</ul>
+</div>
+
+</div>
+
+<div class="highlight">
+
+<h3>Recomendação Executiva</h3>
+
+<p>
+Realizar o Go-Live em 04/06 priorizando estabilidade operacional, segurança dos fluxos críticos e sustentação da adoção dos times.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<section class="blue footer">
+<div class="container">
+
+<h2>Evolução da Operação Comercial</h2>
+
+<p>
+Salesforce como plataforma estratégica para escala, governança e inteligência operacional.
+</p>
+
+</div>
+</section>
+
+</body>
+</html>
